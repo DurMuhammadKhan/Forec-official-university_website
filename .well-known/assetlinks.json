@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.forexoofficialuniversity",
+      "sha256_cert_fingerprints": [
+        "C7:CE:F5:B7:0D:7B:C8:46:39:5B:8C:5C:14:A7:A9:83:71:08:C6:A9:27:7E:BC:65:F0:F0:E4:4A:EC:06:5E:0E"
+      ]
+    }
+  }
+]

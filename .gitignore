@@ -1,0 +1,4 @@
+# The app (APK) is NOT kept in the repo: it is uploaded to GitHub Releases
+# instead, so downloads do not use the website host's bandwidth.
+*.apk
+.DS_Store
